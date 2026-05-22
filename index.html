@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Аліна Ращупкіна - Про мене</title>
+    <style>
+        /* Обнулення відступів, щоб футер ліг на всю ширину екрана */
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body { 
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; 
+            color: #333; 
+            background-color: #fff;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Верхня частина сайту (навігація та логотип) */
+        header { 
+            text-align: center; 
+            padding: 40px 20px 20px 20px;
+        }
+        
+        .logo {
+            width: 45px;
+            height: 45px;
+            border: 2px solid #333;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.2em;
+            margin-bottom: 30px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            text-transform: uppercase;
+            font-size: 0.85em;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+        }
+
+        /* Головний блок з фото та описом */
+        .main-container { 
+            max-width: 800px; 
+            margin: 60px auto; 
+            padding: 0 20px;
+            display: flex; 
+            gap: 40px; 
+            align-items: flex-start;
+            flex: 1; /* Займає весь доступний простір до футера */
+        }
+
+        .profile-img { 
+            width: 240px;
+            height: auto;
+            border-radius: 4px;
+            object-fit: cover;
+        }
+
+        .bio-content {
+            flex: 1;
+        }
+
+        .bio-content h1 {
+            font-size: 2.2em;
+            font-weight: bold;
+            font-style: italic;
+            margin-bottom: 5px;
+        }
+
+        .bio-content .subtitle {
+            font-size: 1.1em;
+            font-style: italic;
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .bio-content p {
+            font-size: 0.95em;
+            line-height: 1.6;
+            color: #444;
+            margin-bottom: 15px;
+        }
+
+        /* Нижня бірюзова плашка */
+        footer {
+            background-color: #1abc9c; /* Той самий насичений бірюзовий колір */
+            color: #fff;
+            padding: 50px 20px;
+            margin-top: auto;
+        }
+
+        .footer-container {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            gap: 40px;
+        }
+
+        .footer-col {
+            flex: 1;
+        }
+
+        .footer-col h3 {
+            font-size: 1.1em;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            font-size: 0.9em;
+            margin-bottom: 8px;
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">A</div>
+        <nav>
+            <a href="#">Blog</a>
+            <a href="#">About</a>
+            <a href="#">GitHub</a>
+            <a href="#">Telegram</a>
+        </nav>
+    </header>
+
+    <main class="main-container">
+        <img src="me.jpg" alt="Аліна Ращупкіна" class="profile-img">
+        
+        <div class="bio-content">
+            <h1>Аліна Ращупкіна</h1>
+            <div class="subtitle">Студентка першого курсу ІСТ</div>
+            
+            <p>
+                Мене звати Аліна. Зараз я активно занурююсь у світ розробки, вивчаючи C++ та основи веб-технологій. 
+                Мій навчальний день зазвичай наповнений алгоритмами, дискретною математикою та практичними роботами у Khmelnytskyi National University.
+            </p>
+            <p>
+                Я завжди відкрита до нових проектів, створення сучасних інтерфейсів та цікавих завдань у сфері IT!
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Skills</h3>
+                <ul>
+                    <li>• HTML5 / CSS3</li>
+                    <li>• C++ Programming</li>
+                    <li>• Web Design</li>
+                    <li>• AI Image Generation</li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Education</h3>
+                <ul>
+                    <li>• Хмельницький національний університет</li>
+                    <li>• Спеціальність "ІСТ"</li>
+                    <li>• Група ІСТ-25-1</li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Hobbies</h3>
+                <ul>
+                    <li>• В'язання амігурумі </li>
+                    <li>• Створення ШІ-аватарів</li>
+                    <li>• The Sims 4 & Minecraft</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
